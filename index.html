@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Titre de la fenêtre -->
+    <title>Les légendes du judo</title>
+
+    <!-- Appliquer le style du fichier css -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Appliquer le script du fichier js (le DOMContentLoaded permet d'attendre le chargement du HTML) -->
+    <script src="script.js"></script>
+  </head>
+
+  <body>
+    <!-- Titre de la page -->
+    <h1>La vie grâce au Judo</h1>
+
+    <div class="contenu">
+      <!-- Carte par défaut, elle est gérée par le script.js -->
+      <article id="carte-defaut" class="carte">
+        <h2 class="carte-titre"></h2>
+
+        <div class="carte-image-container">
+          <img class="carte-image" src="" alt="" />
+          <div class="carte-image-zoom">Zoomer</div>
+        </div>
+
+        <p class="carte-description"></p>
+
+        <!-- Redirection vers la source, dans un nouvel onglet -->
+        <a class="carte-source" href="" target="_blank"></a>
+      </article>
+      <!-- Fin de la carte par défaut -->
+    </div>
+
+    <div class="contribuer">
+      <h2 class="contribuer-titre">Contribuer</h2>
+      <p class="contribuer-texte">
+        Vous aussi, contribuez à la création de ce site en ajoutant des sources
+        ou des images !
+      </p>
+
+      <!-- Formulaire de contribution, on empêche le rechargement de la page avec javascript:void(0) -->
+      <form class="contribuer-form" action="javascript:void(0)">
+       
+       
+          <input
+            class="contribuer-input"
+            type="email"
+            id="email"
+            placeholder="Email*"
+          />
+        </div>
+
+        <input
+          class="contribuer-input"
+          type="text"
+          id="image"
+          placeholder="URL de l'image*"
+        />
+
+        <textarea
+          class="contribuer-input"
+          id="description"
+          placeholder="Description*"
+        ></textarea>
+
+        <button class="contribuer-bouton" id="envoyer" type="submit">
+          Envoyer
+        </button>
+      </form>
+    </div>
+
+    <!-- Popup de zoom sur l'image -->
+    <div id="popup-zoom">
+      <div class="fermer-popup-zoom">Fermer</div>
+      <img id="image-popup-zoom" src="" alt="" />
+    </div>
+
+  
+        <!-- Titre de la fenêtre -->
+    <title>Les légendes du judo | Mentions légales</title>
+
+    <!-- Appliquer le style du fichier css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Titre de la page -->
+    <h1>Mentions légales</h1>
+
+    <article class="mentions-legales">
+      <section class="mentions-section">
+        <h2 class="mentions-titre">Éditeur du site</h2>
+        <p class="mentions-texte">
+          Ce site est édité par <strong>Pépito Boisseau--sable</strong>,
+          étudiant en BUT MMI (Métiers du Multimédia et de l'Internet) à
+          l'Université Gustave Eiffel.
+        </p>
+        <p class="mentions-texte">
+          Contact :
+          <a href="mailto:pepito.boisseausable@edu.univ-eiffel.fr"
+            >pepito.boisseausable@edu.univ-eiffel.fr</a
+          >
+        </p>
+      </section>
+
+      <section class="mentions-section">
+        <h2 class="mentions-titre">Hébergement</h2>
+        <p class="mentions-texte">
+          Ce site est hébergé par <strong>o2switch</strong>.
+        </p>
+        <p class="mentions-texte">
+          Adresse : 222-224 Boulevard Gustave Flaubert, 63000 Clermont-Ferrand,
+          France
+        </p>
+        <p class="mentions-texte">Téléphone : 04 44 44 60 40</p>
+        <p class="mentions-texte">
+          Site web :
+          <a href="https://www.o2switch.fr" target="_blank">www.o2switch.fr</a>
+        </p>
+      </section>
+
+      <section class="mentions-section">
+        <h2 class="mentions-titre">Propriété intellectuelle</h2>
+        <p class="mentions-texte">
+          Les textes présents sur ce site sont la propriété de l'éditeur. Les
+          images utilisées proviennent de sources externes et sont créditées
+          individuellement avec un lien vers leur source d'origine.
+        </p>
+        <p class="mentions-texte">
+          Ce site a été réalisé dans le cadre de la SAÉ 1.05 "Produire un site
+          web" du BUT MMI, année 2025-2026.
+        </p>
+      </section>
+
+      <section class="mentions-section">
+        <h2 class="mentions-titre">Données personnelles</h2>
+        <p class="mentions-texte">
+          Le formulaire de contribution collecte votre nom, email et les
+          informations de votre contribution. Ces données sont utilisées
+          uniquement dans le cadre pédagogique de ce projet et ne sont pas
+          transmises à des tiers.
+        </p>
+        <p class="mentions-texte">
+          Conformément au RGPD, vous pouvez demander l'accès, la rectification
+          ou la suppression de vos données en contactant l'éditeur.
+        </p>
+      </section>
+    </article>
+
+    <!-- Lien de retour -->
+    <a class="mentions-retour" href="index.html">← Retour au site</a>
+
+    <!-- Pied de page -->
+    <footer>
+      <p class="footer-texte">
+        © 2026 – Site Judo – Réalisé par Pépito Boisseau--sable
+      </p>
+    </footer>
+  </body>
+</html>
+
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,260 @@
+@font-face {
+  font-family: 'Montserrat';
+  src: url(fonts/montserrat-variable.ttf) format('truetype');
+}
+
+body {
+  background-color: rgb(8, 8, 8);
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh; /* 100% de la hauteur de la fenêtre */
+  width: 100vw; /* 100% de la largeur de la fenêtre */
+
+  /* Centrer le contenu */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+a {
+  color: rgb(0, 123, 255);
+  transition: color 0.2s ease-in-out;
+  text-decoration: none;
+}
+
+a:hover {
+  color: rgb(0, 96, 199);
+}
+
+.contenu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.carte {
+  width: 400px;
+  padding: 1rem;
+  border: 1px solid rgb(248, 248, 248);
+  border-radius: 10px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.carte:hover {
+  transform: scale(1.025);
+}
+
+#carte-defaut {
+  display: none;
+}
+
+.carte-image {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+}
+
+.carte-image-container {
+  position: relative;
+  display: flex;
+}
+
+.carte-image-zoom {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background-color: rgb(0, 123, 255);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.carte-titre {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.carte-description {
+  color: white;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.carte-source {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.footer-texte {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+#popup-zoom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+#popup-zoom.active {
+  display: flex;
+}
+
+.fermer-popup-zoom {
+  position: absolute;
+  top: 4%;
+  right: 4%;
+  background-color: rgb(0, 123, 255);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.fermer-popup-zoom:hover {
+  background-color: rgb(0, 96, 199);
+  transform: scale(1.025);
+}
+
+#image-popup-zoom {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.contribuer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.contribuer-titre {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.contribuer-texte {
+  color: white;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  margin-top: 0;
+}
+
+/* Styles du formulaire */
+.contribuer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.contribuer-input {
+  background-color: transparent;
+  border: 1px solid rgb(248, 248, 248);
+  border-radius: 5px;
+  padding: 8px 12px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  color: white;
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contribuer-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.contribuer-input:focus {
+  border-color: rgb(0, 123, 255);
+}
+
+textarea.contribuer-input {
+  min-height: 80px;
+}
+
+.contribuer-auteur-email {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.contribuer-auteur-email .contribuer-input {
+  flex: 1;
+}
+
+.contribuer-bouton {
+  background-color: rgb(0, 123, 255);
+  border: none;
+  border-radius: 5px;
+  padding: 8px 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  align-self: flex-end;
+}
+
+.contribuer-bouton:hover {
+  background-color: rgb(0, 96, 199);
+}
+
+/* Styles des mentions légales */
+.mentions-legales {
+  max-width: 700px;
+  padding: 0 1rem;
+}
+
+.mentions-section {
+  margin-bottom: 2rem;
+}
+
+.mentions-titre {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.mentions-texte {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+}
+
+.mentions-retour {
+  margin-bottom: 1rem;
+}

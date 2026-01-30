@@ -1,0 +1,23 @@
+[
+    {
+        "titre": "Ceintures",
+        "image": "images/ceintures.jpg",
+        "description": "Les ceintures de judo sont un élément essentiel du sport qui permettent de suivre notre progression et de nous motiver à nous améliorer.",
+        "auteur": "Judo Club Bonneval",
+        "source": "https://www.judoclubbonneval.fr/index.php/2-non-categorise/4-les-ceintures"
+    },
+    {
+        "titre": "Teddy Riner",
+        "image": "images/teddy-riner.jpg",
+        "description": "Teddy Riner est un judoka français né le 1er janvier 1990. Il a remporté la médaille d'or aux JO 2012, 2016 et 2024. C'est le plus grand judoka de l'histoire du judo, une source d'inspiration pour de nombreux judokas.",
+        "auteur": "L'Equipe",
+        "source": "https://www.lequipe.fr/Judo/Article/Teddy-riner-une-preparation-pour-l-instant-loin-des-competitions/1429222"
+    },
+    {
+        "titre": "Katas",
+        "image": "images/katas.jpg",
+        "description": "Les katas sont des séries de mouvements qui permettent de gagner des points ou de gagner la victoire. Ce sont des techniques précises et complexes qui nous rendent plus performants.",
+        "auteur": "JC Langegardien",
+        "source": "https://www.jc-langegardien.fr/les-katas/"
+    }
+]
